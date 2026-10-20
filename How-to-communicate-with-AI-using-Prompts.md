@@ -1,4 +1,4 @@
-Welcome to the Prompt Wiki by Peter. I created the ABCDE formula to make prompt engineering easier to remember and apply.
+**Welcome to the Prompt Wiki by Peter. I created the ABCDE formula to make prompt engineering easier to remember and apply.
 
 A — Action & Acting Role: What to do, and in what capacity.
 B — Background: Provide enough context so the AI understands the situation.
